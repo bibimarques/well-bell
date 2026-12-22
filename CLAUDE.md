@@ -64,6 +64,7 @@ src/
   store/              stores do Zustand
   theme/              tokens de cor, espaçamento e tipografia (claro/escuro)
 docs/                 pesquisas e decisões de produto
+scripts/build-site.mjs gera o site público (privacidade, termos, bem-estar, excluir conta) a partir de src/i18n + scripts/site/strings.json; GitHub Pages via .github/workflows/site.yml
 supabase/
   migrations/         migrations SQL (estrutura da Supabase CLI)
 ```
@@ -86,4 +87,5 @@ npm run lint
 npm run format
 npm run db:push       # aplica as migrations no projeto Supabase linkado
 npm run db:types      # regenera src/lib/database.types.ts a partir do banco
+npm run site:build    # gera o site em site-dist/ (usa EXPO_PUBLIC_SUPPORT_EMAIL do .env)
 ```

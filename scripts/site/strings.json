@@ -1,0 +1,78 @@
+{
+  "pt-BR": {
+    "htmlLang": "pt-BR",
+    "otherLanguage": "English",
+    "tagline": "Seus objetivos, com intenção.",
+    "description": "Um app de autoconhecimento e bem-estar com práticas de escrita, visualização, afirmações e hábitos para trabalhar seus objetivos com calma e constância.",
+    "features": [
+      "Escolha até três áreas da sua vida e escreva o que você quer construir.",
+      "Métodos como 369, scripting, gratidão e visualização, com passo a passo e exercícios guiados.",
+      "Um compromisso de 7, 21 ou 30 dias, com frases positivas nos horários que você escolher.",
+      "Diário, afirmações, troca de hábitos e Vision Board, tudo privado na sua conta."
+    ],
+    "linksTitle": "Documentos",
+    "contactTitle": "Contato",
+    "contactBody": "Dúvidas, sugestões ou pedidos sobre seus dados: {{email}}",
+    "backHome": "Voltar para o início",
+    "footer": "Well Bell",
+    "docs": {
+      "privacy": "Política de privacidade",
+      "terms": "Termos de uso",
+      "wellbeing": "Aviso de bem-estar",
+      "deleteAccount": "Excluir conta e dados"
+    },
+    "deleteAccount": {
+      "intro": "Você pode excluir sua conta do Well Bell e todos os dados ligados a ela a qualquer momento.",
+      "inAppTitle": "Pelo app",
+      "inAppSteps": [
+        "Abra o Well Bell e entre na sua conta.",
+        "Toque em Perfil, na barra de baixo.",
+        "Role até o fim e toque em Excluir conta.",
+        "Confirme. A conta e os dados são apagados na hora."
+      ],
+      "emailTitle": "Sem acesso ao app",
+      "emailBody": "Escreva para {{email}} a partir do e-mail da sua conta, com o assunto \"Excluir conta\". Excluímos a conta e os dados em até 15 dias e respondemos confirmando.",
+      "whatTitle": "O que é apagado",
+      "retentionTitle": "O que fica guardado",
+      "retentionBody": "Nada fica ligado a você depois da exclusão. Cópias de segurança do provedor de banco de dados podem manter dados por um curto período, até serem substituídas automaticamente."
+    }
+  },
+  "en": {
+    "htmlLang": "en",
+    "otherLanguage": "Português",
+    "tagline": "Your goals, with intention.",
+    "description": "A self-discovery and wellbeing app with writing, visualization, affirmation and habit practices to work on your goals calmly and consistently.",
+    "features": [
+      "Pick up to three areas of your life and write what you want to build.",
+      "Methods like 369, scripting, gratitude and visualization, with step-by-step guided exercises.",
+      "A 7, 21 or 30-day commitment, with positive phrases at the times you choose.",
+      "Journal, affirmations, habit swaps and a Vision Board, all private to your account."
+    ],
+    "linksTitle": "Documents",
+    "contactTitle": "Contact",
+    "contactBody": "Questions, suggestions or requests about your data: {{email}}",
+    "backHome": "Back to home",
+    "footer": "Well Bell",
+    "docs": {
+      "privacy": "Privacy policy",
+      "terms": "Terms of use",
+      "wellbeing": "Wellbeing notice",
+      "deleteAccount": "Delete account and data"
+    },
+    "deleteAccount": {
+      "intro": "You can delete your Well Bell account and all data linked to it at any time.",
+      "inAppTitle": "In the app",
+      "inAppSteps": [
+        "Open Well Bell and sign in.",
+        "Tap Profile in the bottom bar.",
+        "Scroll to the end and tap Delete account.",
+        "Confirm. Your account and data are deleted right away."
+      ],
+      "emailTitle": "Without access to the app",
+      "emailBody": "Write to {{email}} from your account's email address, with the subject \"Delete account\". We delete the account and data within 15 days and reply to confirm.",
+      "whatTitle": "What is deleted",
+      "retentionTitle": "What is kept",
+      "retentionBody": "Nothing stays linked to you after deletion. Backups at our database provider may keep data for a short period until they are automatically replaced."
+    }
+  }
+}

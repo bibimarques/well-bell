@@ -1,0 +1,48 @@
+# Publica o site do Well Bell (política de privacidade, termos, exclusão de conta) no GitHub Pages.
+# Os textos vêm de src/i18n/*.json e scripts/site/strings.json; o gerador é scripts/build-site.mjs.
+# Precisa, uma vez: Settings → Pages → Source: GitHub Actions.
+name: Site
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'src/i18n/**'
+      - 'src/features/legal/legal.ts'
+      - 'scripts/build-site.mjs'
+      - 'scripts/site/**'
+      - 'assets/brand/mark.svg'
+      - '.github/workflows/site.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Gerar o site
+        run: node scripts/build-site.mjs
+        env:
+          # E-mail público de suporte (o mesmo das lojas), não é segredo.
+          SITE_SUPPORT_EMAIL: wellbellapp@gmail.com
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site-dist
+      - id: deployment
+        uses: actions/deploy-pages@v4

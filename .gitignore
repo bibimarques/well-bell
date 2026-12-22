@@ -51,3 +51,5 @@ supabase/.branches/
 
 # claude code (config local de cada pessoa)
 .claude/settings.local.json
+
+site-dist/
