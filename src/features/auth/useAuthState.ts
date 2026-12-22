@@ -1,6 +1,9 @@
+import { useEffect } from 'react';
+
 import { useProfile } from '@/features/profile/api';
 import { parseTimeWindows } from '@/features/profile/timeWindows';
 import { useActiveWishes } from '@/features/wishes/api';
+import { supabase } from '@/lib/supabase';
 import { useSessionStore } from '@/store/session';
 
 export type AuthStatus =
@@ -23,9 +26,17 @@ export function useAuthState() {
   const profile = useProfile();
   const wishes = useActiveWishes();
 
+  // A conta foi excluída (neste ou em outro aparelho), mas a sessão ficou guardada aqui:
+  // o perfil não existe mais. Apaga a sessão local e o app volta para as boas-vindas.
+  const accountGone = isMissingRow(profile.error);
+  useEffect(() => {
+    if (accountGone) void supabase.auth.signOut({ scope: 'local' });
+  }, [accountGone]);
+
   let status: AuthStatus;
   if (!initialized) status = 'loading';
   else if (!session) status = 'signedOut';
+  else if (accountGone) status = 'loading';
   else if (profile.isError || wishes.isError) status = 'error';
   else if (profile.isPending || wishes.isPending) status = 'loading';
   else if (wishes.data.length === 0) status = 'needsGoals';
@@ -39,4 +50,11 @@ export function useAuthState() {
   };
 
   return { status, retry };
+}
+
+/** Erro do PostgREST quando .single() não encontra a linha. */
+function isMissingRow(error: unknown) {
+  return (
+    typeof error === 'object' && error !== null && 'code' in error && error.code === 'PGRST116'
+  );
 }

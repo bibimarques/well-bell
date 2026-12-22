@@ -256,7 +256,7 @@
       "evening": "Noite"
     },
     "windowRange": "{{start}}–{{end}}",
-    "note": "Os lembretes serão ativados numa próxima atualização.",
+    "note": "Você recebe uma frase positiva em cada horário escolhido, se ativar as notificações. Dá para mudar no Perfil.",
     "save": "Concluir",
     "errors": {
       "noWindow": "Escolha pelo menos um horário."
@@ -837,5 +837,31 @@
     "confirm": "Excluir",
     "cancel": "Cancelar",
     "error": "Não foi possível excluir a conta. Confira sua conexão e tente de novo."
+  },
+  "notifications": {
+    "channelName": "Frases positivas",
+    "titles": {
+      "morning": "Sua frase da manhã",
+      "midday": "Uma pausa no meio do dia",
+      "afternoon": "Sua frase da tarde",
+      "evening": "Para fechar o dia",
+      "default": "Sua frase de agora"
+    },
+    "prompt": {
+      "title": "Frases positivas nos seus horários",
+      "body": "Receba uma afirmação sua em cada horário que você escolheu. Você pode desligar quando quiser no Perfil.",
+      "enable": "Ativar",
+      "later": "Agora não",
+      "denied": "As notificações estão bloqueadas. Dá para liberar nos ajustes do celular."
+    },
+    "profile": {
+      "title": "Frases positivas",
+      "on": "Ligadas nos seus horários",
+      "off": "Desligadas",
+      "blocked": "Bloqueadas nos ajustes do celular",
+      "unavailable": "Indisponíveis nesta versão do app",
+      "openSettings": "Abrir ajustes",
+      "toggle": "Frases positivas por notificação"
+    }
   }
 }

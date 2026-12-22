@@ -9,7 +9,7 @@ App de manifestação e positividade em React Native. A pessoa escreve de 1 a 3 
 - Idiomas: pt-BR e en desde o início; es depois. Fallback: en.
 - Negócio: gastar o mínimo possível. Prefira soluções sem custo fixo.
 - Conteúdo dos métodos, afirmações e (no futuro) meditações segue as regras de `docs/pesquisa-manifestacao.md`: sem promessas de resultado, sem culpar a pessoa, sonho junto com o caminho.
-- Fase atual: **Fase 1 (fundação)**. Ainda NÃO implementar geração de meditação, áudio, notificações nem assinatura. Exceção aprovada pela Gabriella: o som ambiente da Visualização (`assets/sounds/visualization-ambient.m4a`, gerado por código, sem música de terceiros; tocado pelo `expo-audio` em `src/features/practice/ambientSound.ts`). Não descrever o som como "frequência de cura" nem prometer efeito.
+- Fase atual: **Fase 2**, aberta pela Gabriella em 22/12/2026 depois da Fase 1 (fundação) completa. Primeiro item: frases positivas por notificação local (`expo-notifications`, sem servidor nem push; `src/features/notifications/`). Ainda NÃO implementar geração de meditação nem assinatura sem ela decidir modelo, voz, custo e o que é pago. Som: só o ambiente da Visualização (`assets/sounds/visualization-ambient.m4a`, gerado por código, sem música de terceiros; tocado pelo `expo-audio` em `src/features/practice/ambientSound.ts`). Não descrever o som como "frequência de cura" nem prometer efeito.
 
 ## Regras de trabalho
 
@@ -55,6 +55,7 @@ src/
   components/         componentes de UI compartilhados (usam os tokens do tema)
   features/           uma pasta por funcionalidade
     auth/
+    notifications/    frases positivas agendadas nos horários da pessoa (7 dias à frente, reagenda ao abrir)
     onboarding/
     profile/
     wishes/

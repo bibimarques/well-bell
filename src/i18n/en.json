@@ -256,7 +256,7 @@
       "evening": "Evening"
     },
     "windowRange": "{{start}}–{{end}}",
-    "note": "Reminders will be turned on in an upcoming update.",
+    "note": "You'll get a positive phrase at each time you choose, if you turn on notifications. You can change this in Profile.",
     "save": "Finish",
     "errors": {
       "noWindow": "Choose at least one time of day."
@@ -837,5 +837,31 @@
     "confirm": "Delete",
     "cancel": "Cancel",
     "error": "We couldn't delete your account. Check your connection and try again."
+  },
+  "notifications": {
+    "channelName": "Positive phrases",
+    "titles": {
+      "morning": "Your morning phrase",
+      "midday": "A midday pause",
+      "afternoon": "Your afternoon phrase",
+      "evening": "To close your day",
+      "default": "Your phrase for now"
+    },
+    "prompt": {
+      "title": "Positive phrases at your times",
+      "body": "Get one of your affirmations at each time of day you chose. You can turn this off anytime in Profile.",
+      "enable": "Turn on",
+      "later": "Not now",
+      "denied": "Notifications are blocked. You can allow them in your phone's settings."
+    },
+    "profile": {
+      "title": "Positive phrases",
+      "on": "On at your times of day",
+      "off": "Off",
+      "blocked": "Blocked in your phone's settings",
+      "unavailable": "Not available in this app version",
+      "openSettings": "Open settings",
+      "toggle": "Positive phrase notifications"
+    }
   }
 }

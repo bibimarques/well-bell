@@ -9,6 +9,7 @@ import { signOut } from '@/features/auth/api';
 import { useHabits } from '@/features/habits/api';
 import { formatDay } from '@/features/journal/dates';
 import { auraFromAreas } from '@/features/onboarding/lifeAreas';
+import { PhrasesSwitchRow } from '@/features/notifications/PhrasesSwitchRow';
 import { useCommitmentProgress, useStreak } from '@/features/practice/api';
 import { useProfile, useUpdateProfile } from '@/features/profile/api';
 import { parseTimeWindows, timeWindowPresets } from '@/features/profile/timeWindows';
@@ -242,6 +243,10 @@ export default function Profile() {
           subtitle={scheduleSummary || undefined}
           onPress={() => router.push('/settings/schedule')}
         />
+      </Card>
+
+      <Card style={{ paddingVertical: spacing.xs }}>
+        <PhrasesSwitchRow />
       </Card>
 
       <AppText variant="label" color="textMuted" style={{ marginTop: spacing.sm }}>

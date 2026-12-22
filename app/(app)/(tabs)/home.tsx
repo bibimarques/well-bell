@@ -20,6 +20,7 @@ import { HabitCard } from '@/features/habits/HabitCard';
 import { dayPeriod, pickDailyItem } from '@/features/home/dailyAffirmation';
 import { Orbit, type OrbitPlanet } from '@/features/home/Orbit';
 import { findMethod, methodCategoryAura } from '@/features/methods/catalog';
+import { PhrasesPrompt } from '@/features/notifications/PhrasesPrompt';
 import { auraFromAreas, lifeAreaAura } from '@/features/onboarding/lifeAreas';
 import { useStreak, useTodayPracticeMethods } from '@/features/practice/api';
 import { useProfile } from '@/features/profile/api';
@@ -228,6 +229,8 @@ export default function Home() {
           </AppText>
         </Pressable>
       ) : null}
+
+      <PhrasesPrompt />
 
       {routine.length === 0 ? (
         <Card tint={auraColors.pink} style={{ gap: spacing.sm }}>

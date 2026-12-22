@@ -51,6 +51,14 @@
             "backgroundColor": "#1B1530"
           }
         }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#C9B0F5",
+          "enableRemoteNotifications": false
+        }
       ]
     ],
     "scheme": "wellbell",

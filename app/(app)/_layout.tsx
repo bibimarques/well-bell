@@ -1,6 +1,7 @@
 import { Stack } from 'expo-router';
 
 import { UndoToast } from '@/components';
+import { usePhraseNotifications } from '@/features/notifications/usePhraseNotifications';
 import { useTheme } from '@/theme';
 
 export const unstable_settings = { anchor: '(tabs)' };
@@ -8,6 +9,8 @@ export const unstable_settings = { anchor: '(tabs)' };
 /** As abas ficam embaixo; telas de detalhe (como um método) abrem por cima delas, sem o menu. */
 export default function AppLayout() {
   const { colors } = useTheme();
+  // Frases positivas agendadas de acordo com os horários e as afirmações da pessoa.
+  usePhraseNotifications();
   return (
     <>
       <Stack
