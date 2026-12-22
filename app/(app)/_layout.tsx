@@ -24,6 +24,7 @@ export default function AppLayout() {
         <Stack.Screen name="settings/goals" />
         <Stack.Screen name="settings/commitment" />
         <Stack.Screen name="settings/schedule" />
+        <Stack.Screen name="settings/delete-account" />
       </Stack>
       {/* "Apagado · Desfazer", por cima de qualquer tela da área logada. */}
       <UndoToast />

@@ -48,6 +48,8 @@ function RootNavigator() {
           <Stack.Screen name="(app)" />
         </Stack.Protected>
         <Stack.Screen name="auth/callback" />
+        {/* Privacidade, termos e aviso de bem-estar: abrem com ou sem conta. */}
+        <Stack.Screen name="legal/[doc]" />
       </Stack>
       <StatusBar style={scheme === 'dark' ? 'light' : 'dark'} />
     </>

@@ -4,7 +4,9 @@ import { useTranslation } from 'react-i18next';
 import { FlatList, useWindowDimensions, View } from 'react-native';
 
 import { AppText, Aura, Button, Logo, Screen } from '@/components';
+import { enabledSocialProviders } from '@/features/auth/providers';
 import { SocialAuthButtons } from '@/features/auth/SocialAuthButtons';
+import { LegalNotice } from '@/features/legal/LegalNotice';
 import { fontFamilies, useTheme, type AuraColor, withAlpha } from '@/theme';
 
 const slides = [
@@ -113,6 +115,8 @@ export default function Welcome() {
           variant="ghost"
           onPress={() => router.push('/sign-in')}
         />
+        {/* O login social também cria conta: o aviso dos termos aparece junto. */}
+        {enabledSocialProviders.length > 0 ? <LegalNotice /> : null}
       </View>
     </Screen>
   );

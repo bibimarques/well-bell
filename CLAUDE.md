@@ -48,8 +48,9 @@ app/                  rotas do Expo Router (só telas e layouts)
   (app)/habits        troca de hábitos: o que deixar, o que fazer no lugar e os dias marcados
   (app)/journal-entry nova anotação ou conquista do Diário
   (app)/vision-board  Vision Board com fotos no Storage privado (bucket vision-board)
-  (app)/settings/     objetivos, compromisso e horários editados pelo Perfil
+  (app)/settings/     objetivos, compromisso e horários editados pelo Perfil; excluir conta (função delete_my_account)
   auth/callback.tsx   destino do link de confirmação do e-mail
+  legal/[doc]         privacidade, termos e aviso de bem-estar (textos em i18n legal.*; abre com ou sem conta)
 src/
   components/         componentes de UI compartilhados (usam os tokens do tema)
   features/           uma pasta por funcionalidade

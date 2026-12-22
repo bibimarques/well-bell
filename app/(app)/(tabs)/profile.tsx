@@ -258,6 +258,35 @@ export default function Profile() {
         ))}
       </View>
 
+      <AppText variant="label" color="textMuted" style={{ marginTop: spacing.sm }}>
+        {t('profile.aboutSection')}
+      </AppText>
+      <Card style={{ paddingVertical: spacing.xs, gap: 0 }}>
+        <LinkRow
+          plain
+          icon="heartStar"
+          tint={auraColors.pink}
+          title={t('profile.about.wellbeing')}
+          onPress={() => router.push({ pathname: '/legal/[doc]', params: { doc: 'wellbeing' } })}
+        />
+        <View style={divider} />
+        <LinkRow
+          plain
+          icon="shield-checkmark-outline"
+          tint={auraColors.sky}
+          title={t('profile.about.privacy')}
+          onPress={() => router.push({ pathname: '/legal/[doc]', params: { doc: 'privacy' } })}
+        />
+        <View style={divider} />
+        <LinkRow
+          plain
+          icon="document-text-outline"
+          tint={auraColors.lilac}
+          title={t('profile.about.terms')}
+          onPress={() => router.push({ pathname: '/legal/[doc]', params: { doc: 'terms' } })}
+        />
+      </Card>
+
       {error ? <AppText color="error">{error}</AppText> : null}
       <Button
         title={t('profile.signOut')}
@@ -265,6 +294,16 @@ export default function Profile() {
         onPress={handleSignOut}
         loading={signingOut}
       />
+      <Pressable
+        accessibilityRole="button"
+        hitSlop={12}
+        onPress={() => router.push('/settings/delete-account')}
+        style={{ alignSelf: 'center', paddingVertical: spacing.xs }}
+      >
+        <AppText variant="bodySmall" color="error">
+          {t('profile.deleteAccount')}
+        </AppText>
+      </Pressable>
     </Screen>
   );
 }

@@ -61,6 +61,26 @@ export async function signInWithProvider(provider: SocialProviderId): Promise<bo
   return createSessionFromUrl(result.url);
 }
 
+/**
+ * Exclui a conta para sempre: primeiro as fotos do Vision Board no Storage, depois o usuário
+ * (a função delete_my_account apaga o resto em cascata). No fim, limpa a sessão do aparelho.
+ */
+export async function deleteAccount(userId: string) {
+  const bucket = supabase.storage.from('vision-board');
+  const { data: files, error: listError } = await bucket.list(userId, { limit: 1000 });
+  if (listError) throw listError;
+  if (files.length > 0) {
+    const { error } = await bucket.remove(files.map((file) => `${userId}/${file.name}`));
+    if (error) throw error;
+  }
+
+  const { error } = await supabase.rpc('delete_my_account');
+  if (error) throw error;
+
+  // O usuário já não existe no servidor: basta apagar a sessão guardada no aparelho.
+  await supabase.auth.signOut({ scope: 'local' });
+}
+
 export async function signOut() {
   const { error } = await supabase.auth.signOut();
   if (error) throw error;

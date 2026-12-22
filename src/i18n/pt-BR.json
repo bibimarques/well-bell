@@ -699,7 +699,14 @@
     "stats": {
       "commitmentOf": "de {{total}} dias do compromisso",
       "noCommitment": "sem compromisso ativo"
-    }
+    },
+    "aboutSection": "Sobre",
+    "about": {
+      "wellbeing": "Um cuidado importante",
+      "privacy": "Política de privacidade",
+      "terms": "Termos de uso"
+    },
+    "deleteAccount": "Excluir conta"
   },
   "theme": {
     "toLight": "Mudar para o modo dia",
@@ -711,5 +718,124 @@
     "entry": "Anotação apagada",
     "affirmation": "Afirmação apagada",
     "photo": "Foto apagada"
+  },
+  "legal": {
+    "updated": "Última atualização: {{date}}",
+    "contactFallback": "o e-mail de suporte informado na página do Well Bell na loja de aplicativos",
+    "privacy": {
+      "title": "Política de privacidade",
+      "intro": "Esta política explica quais dados o Well Bell guarda, para quê e como você controla tudo isso, conforme a Lei Geral de Proteção de Dados (LGPD).",
+      "sections": [
+        {
+          "title": "Quais dados guardamos",
+          "body": "Da sua conta: nome, e-mail e senha (a senha fica protegida pelo serviço de login e nós não temos acesso a ela). Do seu uso: idioma, fuso horário, objetivos, compromisso de dias, horários, rotina, práticas feitas, anotações e conquistas do Diário, afirmações, hábitos e as fotos e legendas do seu Vision Board. No seu aparelho ficam só preferências, como o tema e o som da Visualização."
+        },
+        {
+          "title": "Para que usamos",
+          "body": "Só para o app funcionar para você: mostrar seus objetivos, montar suas práticas, guardar seu histórico e sua sequência de dias. Não vendemos seus dados, não mostramos anúncios e não usamos rastreamento para publicidade."
+        },
+        {
+          "title": "Base legal",
+          "body": "Tratamos seus dados para cumprir o contrato de uso do app (os termos de uso) e, no caso de conteúdos pessoais como objetivos, anotações e fotos, com o seu consentimento, que você dá ao escrevê-los e pode retirar apagando o conteúdo ou a conta."
+        },
+        {
+          "title": "Onde os dados ficam",
+          "body": "Os dados ficam guardados no Supabase, o serviço de banco de dados e login que usamos, em servidores que podem estar fora do Brasil. As fotos do Vision Board ficam em um espaço privado: só a sua conta consegue vê-las. Se você entrar com Google ou Apple, essas empresas também tratam os dados do login, conforme as políticas delas."
+        },
+        {
+          "title": "Por quanto tempo",
+          "body": "Enquanto sua conta existir. Quando você exclui a conta, apagamos seus dados e fotos na hora. Cópias de segurança do provedor podem guardar dados por um curto período antes de serem apagadas também."
+        },
+        {
+          "title": "Seus direitos",
+          "body": "Você pode ver e corrigir seus dados no próprio app, apagar qualquer conteúdo e excluir sua conta em Perfil → Excluir conta. Também pode pedir uma cópia dos seus dados ou tirar dúvidas pelo contato abaixo."
+        },
+        {
+          "title": "Menores de idade",
+          "body": "O Well Bell é destinado a pessoas com 18 anos ou mais."
+        },
+        {
+          "title": "Mudanças nesta política",
+          "body": "Se esta política mudar de um jeito importante, avisaremos no app antes de a mudança valer."
+        },
+        {
+          "title": "Contato",
+          "body": "Para qualquer pedido sobre seus dados, escreva para {{email}}."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Termos de uso",
+      "intro": "Ao criar uma conta no Well Bell, você concorda com estes termos.",
+      "sections": [
+        {
+          "title": "O que é o Well Bell",
+          "body": "Um app de autoconhecimento e bem-estar com práticas de escrita, visualização, afirmações e hábitos para trabalhar seus objetivos com intenção."
+        },
+        {
+          "title": "O que o app não é",
+          "body": "O Well Bell não é tratamento de saúde e não substitui acompanhamento psicológico, psiquiátrico ou médico. As práticas ajudam a dar foco e constância, mas não garantem nenhum resultado: o caminho até cada objetivo depende de muitas coisas, inclusive fora do seu controle."
+        },
+        {
+          "title": "Sua conta",
+          "body": "Você é responsável por manter sua senha segura e pelas informações que coloca no app. Você precisa ter 18 anos ou mais para usar o Well Bell."
+        },
+        {
+          "title": "Seu conteúdo",
+          "body": "Tudo o que você escreve e as fotos que adiciona continuam sendo seus. Nós só guardamos esse conteúdo para mostrá-lo a você. Não adicione fotos ou textos que você não tenha o direito de usar."
+        },
+        {
+          "title": "Uso adequado",
+          "body": "Não use o app para atividades ilegais nem tente acessar dados de outras pessoas ou prejudicar o funcionamento do serviço."
+        },
+        {
+          "title": "Disponibilidade",
+          "body": "Trabalhamos para o app funcionar bem, mas ele pode ter falhas ou ficar fora do ar por um tempo. Funcionalidades podem mudar ou deixar de existir."
+        },
+        {
+          "title": "Encerramento",
+          "body": "Você pode excluir sua conta quando quiser, em Perfil → Excluir conta. Podemos suspender contas que violem estes termos."
+        },
+        {
+          "title": "Mudanças e lei aplicável",
+          "body": "Se estes termos mudarem de um jeito importante, avisaremos no app. Estes termos seguem as leis do Brasil."
+        },
+        {
+          "title": "Contato",
+          "body": "Dúvidas sobre estes termos: {{email}}."
+        }
+      ]
+    },
+    "wellbeing": {
+      "title": "Um cuidado importante",
+      "intro": "O Well Bell é um espaço para cuidar dos seus objetivos com carinho e constância.",
+      "sections": [
+        {
+          "title": "Não substitui ajuda profissional",
+          "body": "As práticas do app não são tratamento e não substituem psicólogos, psiquiatras ou médicos. Se você está passando por um momento difícil, conversar com um profissional faz diferença."
+        },
+        {
+          "title": "Se precisar de ajuda agora",
+          "body": "No Brasil, o CVV atende de graça e a qualquer hora pelo telefone 188 ou pelo site cvv.org.br. Em emergência, ligue 192 (SAMU)."
+        },
+        {
+          "title": "Sem culpa",
+          "body": "Nem tudo depende só de você. Se um objetivo demora ou muda, isso não significa que você fez algo errado."
+        }
+      ]
+    },
+    "signUpNotice": "Ao criar a conta, você concorda com os <terms>Termos de uso</terms> e a <privacy>Política de privacidade</privacy>."
+  },
+  "deleteAccount": {
+    "title": "Excluir conta",
+    "intro": "Sua conta e tudo o que está nela serão apagados para sempre. Não dá para desfazer.",
+    "whatGoes": "O que será apagado",
+    "items": "Seus objetivos, compromisso e horários; práticas, sequência de dias e rotina; anotações e conquistas do Diário; afirmações e hábitos; e as fotos do Vision Board.",
+    "submit": "Excluir minha conta",
+    "confirmTitle": "Excluir a conta para sempre?",
+    "confirmMessage": "Seus dados e fotos serão apagados agora e não poderão ser recuperados.",
+    "confirm": "Excluir",
+    "cancel": "Cancelar",
+    "error": "Não foi possível excluir a conta. Confira sua conexão e tente de novo."
   }
 }

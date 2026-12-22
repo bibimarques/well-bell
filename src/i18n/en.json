@@ -699,7 +699,14 @@
     "stats": {
       "commitmentOf": "of {{total}} commitment days",
       "noCommitment": "no active commitment"
-    }
+    },
+    "aboutSection": "About",
+    "about": {
+      "wellbeing": "An important note",
+      "privacy": "Privacy policy",
+      "terms": "Terms of use"
+    },
+    "deleteAccount": "Delete account"
   },
   "theme": {
     "toLight": "Switch to day mode",
@@ -711,5 +718,124 @@
     "entry": "Note deleted",
     "affirmation": "Affirmation deleted",
     "photo": "Photo deleted"
+  },
+  "legal": {
+    "updated": "Last updated: {{date}}",
+    "contactFallback": "the support email listed on Well Bell's app store page",
+    "privacy": {
+      "title": "Privacy policy",
+      "intro": "This policy explains what data Well Bell keeps, why, and how you stay in control of it, in line with Brazil's General Data Protection Law (LGPD).",
+      "sections": [
+        {
+          "title": "What we keep",
+          "body": "From your account: name, email and password (the password is protected by the sign-in service and we can't see it). From your use: language, time zone, goals, day commitment, times of day, routine, completed practices, journal notes and wins, affirmations, habits, and your Vision Board photos and captions. Your device only keeps preferences, such as the theme and the Visualization sound."
+        },
+        {
+          "title": "What we use it for",
+          "body": "Only to make the app work for you: showing your goals, building your practices, keeping your history and your streak. We don't sell your data, show ads or use advertising tracking."
+        },
+        {
+          "title": "Legal basis",
+          "body": "We process your data to provide the app under the terms of use and, for personal content such as goals, notes and photos, with your consent, which you give by writing them and can withdraw by deleting that content or your account."
+        },
+        {
+          "title": "Where your data lives",
+          "body": "Your data is stored with Supabase, the database and sign-in service we use, on servers that may be outside Brazil. Vision Board photos are kept in private storage that only your account can access. If you sign in with Google or Apple, those companies also process your sign-in data under their own policies."
+        },
+        {
+          "title": "How long we keep it",
+          "body": "For as long as your account exists. When you delete your account, we erase your data and photos right away. The provider's backups may keep data for a short period before it is erased too."
+        },
+        {
+          "title": "Your rights",
+          "body": "You can see and correct your data in the app, delete any content, and delete your account under Profile → Delete account. You can also ask for a copy of your data or ask questions using the contact below."
+        },
+        {
+          "title": "Minors",
+          "body": "Well Bell is meant for people aged 18 or older."
+        },
+        {
+          "title": "Changes to this policy",
+          "body": "If this policy changes in an important way, we'll let you know in the app before the change takes effect."
+        },
+        {
+          "title": "Contact",
+          "body": "For any request about your data, write to {{email}}."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Terms of use",
+      "intro": "By creating a Well Bell account, you agree to these terms.",
+      "sections": [
+        {
+          "title": "What Well Bell is",
+          "body": "A self-reflection and well-being app with writing, visualization, affirmation and habit practices to work on your goals with intention."
+        },
+        {
+          "title": "What the app is not",
+          "body": "Well Bell is not health care and does not replace psychological, psychiatric or medical support. The practices help with focus and consistency, but they don't guarantee any result: the path to each goal depends on many things, including things outside your control."
+        },
+        {
+          "title": "Your account",
+          "body": "You're responsible for keeping your password safe and for the information you add to the app. You must be 18 or older to use Well Bell."
+        },
+        {
+          "title": "Your content",
+          "body": "Everything you write and the photos you add remain yours. We only store this content to show it to you. Don't add photos or text you don't have the right to use."
+        },
+        {
+          "title": "Acceptable use",
+          "body": "Don't use the app for illegal activities, or try to access other people's data or disrupt the service."
+        },
+        {
+          "title": "Availability",
+          "body": "We work to keep the app running well, but it may have bugs or be unavailable for a while. Features may change or be removed."
+        },
+        {
+          "title": "Ending your use",
+          "body": "You can delete your account at any time under Profile → Delete account. We may suspend accounts that break these terms."
+        },
+        {
+          "title": "Changes and governing law",
+          "body": "If these terms change in an important way, we'll let you know in the app. These terms are governed by the laws of Brazil."
+        },
+        {
+          "title": "Contact",
+          "body": "Questions about these terms: {{email}}."
+        }
+      ]
+    },
+    "wellbeing": {
+      "title": "An important note",
+      "intro": "Well Bell is a space to care for your goals with kindness and consistency.",
+      "sections": [
+        {
+          "title": "Not a replacement for professional help",
+          "body": "The app's practices are not treatment and don't replace psychologists, psychiatrists or doctors. If you're going through a hard time, talking to a professional makes a difference."
+        },
+        {
+          "title": "If you need help now",
+          "body": "If you're in crisis, contact your local emergency number or a crisis line in your country. In Brazil, CVV answers for free at any time at 188 or cvv.org.br."
+        },
+        {
+          "title": "No blame",
+          "body": "Not everything depends on you alone. If a goal takes longer or changes, it doesn't mean you did something wrong."
+        }
+      ]
+    },
+    "signUpNotice": "By creating an account, you agree to the <terms>Terms of use</terms> and the <privacy>Privacy policy</privacy>."
+  },
+  "deleteAccount": {
+    "title": "Delete account",
+    "intro": "Your account and everything in it will be erased for good. This can't be undone.",
+    "whatGoes": "What will be erased",
+    "items": "Your goals, commitment and times of day; practices, streak and routine; journal notes and wins; affirmations and habits; and your Vision Board photos.",
+    "submit": "Delete my account",
+    "confirmTitle": "Delete your account for good?",
+    "confirmMessage": "Your data and photos will be erased now and can't be recovered.",
+    "confirm": "Delete",
+    "cancel": "Cancel",
+    "error": "We couldn't delete your account. Check your connection and try again."
   }
 }

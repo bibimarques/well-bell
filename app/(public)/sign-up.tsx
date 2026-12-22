@@ -7,6 +7,7 @@ import { signUpWithEmail } from '@/features/auth/api';
 import { getAuthErrorKey } from '@/features/auth/errors';
 import { SocialAuthButtons } from '@/features/auth/SocialAuthButtons';
 import { isValidEmail, MIN_PASSWORD_LENGTH } from '@/features/auth/validation';
+import { LegalNotice } from '@/features/legal/LegalNotice';
 import { useTheme } from '@/theme';
 
 type FieldErrors = Partial<Record<'name' | 'email' | 'password', string>>;
@@ -88,6 +89,7 @@ export default function SignUp() {
       {formError ? <AppText color="error">{formError}</AppText> : null}
 
       <Button title={t('auth.signUp.submit')} onPress={submit} loading={submitting} />
+      <LegalNotice />
       <SocialAuthButtons divider="before" />
       <Button
         title={t('auth.signUp.haveAccount')}

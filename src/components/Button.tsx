@@ -5,7 +5,8 @@ import { auraColors, useTheme } from '@/theme';
 type ButtonProps = {
   title: string;
   onPress: () => void;
-  variant?: 'primary' | 'secondary' | 'ghost';
+  /** danger: ação que não se desfaz, como excluir a conta. */
+  variant?: 'primary' | 'secondary' | 'ghost' | 'danger';
   loading?: boolean;
   disabled?: boolean;
 };
@@ -23,7 +24,7 @@ export function Button({
   const backgroundColor =
     variant === 'primary'
       ? colors.primary
-      : variant === 'secondary'
+      : variant === 'secondary' || variant === 'danger'
         ? colors.glassStrong
         : 'transparent';
   const textColor =
@@ -31,7 +32,9 @@ export function Button({
       ? colors.onButton
       : variant === 'secondary'
         ? colors.text
-        : colors.primary;
+        : variant === 'danger'
+          ? colors.error
+          : colors.primary;
 
   return (
     <Pressable
@@ -48,8 +51,8 @@ export function Button({
             : undefined,
         boxShadow:
           variant === 'primary' && !isDisabled ? `0 8px 20px -6px ${auraColors.pink}` : undefined,
-        borderWidth: variant === 'secondary' ? 1 : 0,
-        borderColor: colors.glassBorder,
+        borderWidth: variant === 'secondary' || variant === 'danger' ? 1 : 0,
+        borderColor: variant === 'danger' ? colors.error : colors.glassBorder,
         borderRadius: radius.pill,
         minHeight: 52,
         paddingVertical: spacing.md,

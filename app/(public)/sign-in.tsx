@@ -5,7 +5,9 @@ import { useTranslation } from 'react-i18next';
 import { AppText, Button, Screen, TextField } from '@/components';
 import { signInWithEmail } from '@/features/auth/api';
 import { getAuthErrorKey, isEmailNotConfirmed } from '@/features/auth/errors';
+import { enabledSocialProviders } from '@/features/auth/providers';
 import { SocialAuthButtons } from '@/features/auth/SocialAuthButtons';
+import { LegalNotice } from '@/features/legal/LegalNotice';
 import { isValidEmail } from '@/features/auth/validation';
 import { useTheme } from '@/theme';
 
@@ -74,6 +76,7 @@ export default function SignIn() {
 
       <Button title={t('auth.signIn.submit')} onPress={submit} loading={submitting} />
       <SocialAuthButtons divider="before" />
+      {enabledSocialProviders.length > 0 ? <LegalNotice /> : null}
       <Button
         title={t('auth.signIn.noAccount')}
         variant="ghost"
