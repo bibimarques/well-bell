@@ -751,8 +751,8 @@
           "body": "You can see and correct your data in the app, delete any content, and delete your account under Profile → Delete account. You can also ask for a copy of your data or ask questions using the contact below."
         },
         {
-          "title": "Minors",
-          "body": "Well Bell is meant for people aged 18 or older."
+          "title": "Children and teenagers",
+          "body": "Well Bell can be used from age 13 and is not meant for children under 13. People under 18 should use the app with a parent or legal guardian's knowledge. For teenagers, we follow Brazil's LGPD and Digital Statute of Children and Adolescents: we keep only what's needed, show no ads, build no advertising profiles, offer no contact with other people inside the app, and keep all content private. Parents or guardians can ask to access, correct or delete the data using the contact below."
         },
         {
           "title": "Changes to this policy",
@@ -778,7 +778,7 @@
         },
         {
           "title": "Your account",
-          "body": "You're responsible for keeping your password safe and for the information you add to the app. You must be 18 or older to use Well Bell."
+          "body": "You're responsible for keeping your password safe and for the information you add to the app. You must be 13 or older to use Well Bell. If you're under 18, use the app with the knowledge and agreement of a parent or legal guardian."
         },
         {
           "title": "Your content",
@@ -824,7 +824,7 @@
         }
       ]
     },
-    "signUpNotice": "By creating an account, you agree to the <terms>Terms of use</terms> and the <privacy>Privacy policy</privacy>."
+    "signUpNotice": "By creating an account, you confirm you're 13 or older and agree to the <terms>Terms of use</terms> and the <privacy>Privacy policy</privacy>."
   },
   "deleteAccount": {
     "title": "Delete account",

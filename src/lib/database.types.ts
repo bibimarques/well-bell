@@ -360,7 +360,10 @@ export type Database = {
       [_ in never]: never;
     };
     Functions: {
-      delete_my_account: { Args: never; Returns: undefined };
+      delete_my_account: {
+        Args: Record<PropertyKey, never>;
+        Returns: undefined;
+      };
     };
     Enums: {
       journal_kind: 'note' | 'win';

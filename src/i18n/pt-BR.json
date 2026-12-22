@@ -751,8 +751,8 @@
           "body": "Você pode ver e corrigir seus dados no próprio app, apagar qualquer conteúdo e excluir sua conta em Perfil → Excluir conta. Também pode pedir uma cópia dos seus dados ou tirar dúvidas pelo contato abaixo."
         },
         {
-          "title": "Menores de idade",
-          "body": "O Well Bell é destinado a pessoas com 18 anos ou mais."
+          "title": "Crianças e adolescentes",
+          "body": "O Well Bell pode ser usado a partir dos 13 anos e não é destinado a crianças menores de 13. Quem tem menos de 18 anos deve usar o app com o conhecimento de um responsável legal. Para adolescentes, seguimos a LGPD e o Estatuto Digital da Criança e do Adolescente: guardamos só o necessário, não mostramos anúncios, não criamos perfis para publicidade, não há contato com outras pessoas dentro do app e todo o conteúdo é privado. Responsáveis podem pedir acesso, correção ou exclusão dos dados pelo contato abaixo."
         },
         {
           "title": "Mudanças nesta política",
@@ -778,7 +778,7 @@
         },
         {
           "title": "Sua conta",
-          "body": "Você é responsável por manter sua senha segura e pelas informações que coloca no app. Você precisa ter 18 anos ou mais para usar o Well Bell."
+          "body": "Você é responsável por manter sua senha segura e pelas informações que coloca no app. Você precisa ter 13 anos ou mais para usar o Well Bell. Se tiver menos de 18, use o app com o conhecimento e a concordância de um responsável legal."
         },
         {
           "title": "Seu conteúdo",
@@ -824,7 +824,7 @@
         }
       ]
     },
-    "signUpNotice": "Ao criar a conta, você concorda com os <terms>Termos de uso</terms> e a <privacy>Política de privacidade</privacy>."
+    "signUpNotice": "Ao criar a conta, você confirma ter 13 anos ou mais e concorda com os <terms>Termos de uso</terms> e a <privacy>Política de privacidade</privacy>."
   },
   "deleteAccount": {
     "title": "Excluir conta",
