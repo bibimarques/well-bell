@@ -33,6 +33,43 @@ export async function signInWithEmail(input: { email: string; password: string }
   return data;
 }
 
+/**
+ * Confirma o cadastro com o código que chega por e-mail e já abre a sessão.
+ * O código substitui o link: funciona no Expo Go e mesmo se o e-mail for aberto em outro aparelho.
+ */
+export async function verifySignUpCode(email: string, code: string) {
+  const { error } = await supabase.auth.verifyOtp({ email, token: code, type: 'email' });
+  if (!error) return;
+  // Contas criadas antes da troca guardam o código como confirmação de cadastro.
+  const retry = await supabase.auth.verifyOtp({ email, token: code, type: 'signup' });
+  if (retry.error) throw error;
+}
+
+/** Manda o código de redefinição de senha. Não diz se o e-mail existe, para não expor contas. */
+export async function sendPasswordResetCode(email: string) {
+  const { error } = await supabase.auth.resetPasswordForEmail(email);
+  if (error) throw error;
+}
+
+/**
+ * Confere o código de redefinição e troca a senha. O código abre a sessão, então a pessoa
+ * já entra no app com a senha nova.
+ */
+export async function resetPasswordWithCode(input: {
+  email: string;
+  code: string;
+  password: string;
+}) {
+  const { error } = await supabase.auth.verifyOtp({
+    email: input.email,
+    token: input.code,
+    type: 'recovery',
+  });
+  if (error) throw error;
+  const { error: updateError } = await supabase.auth.updateUser({ password: input.password });
+  if (updateError) throw updateError;
+}
+
 export async function resendConfirmationEmail(email: string) {
   const { error } = await supabase.auth.resend({
     type: 'signup',

@@ -65,10 +65,15 @@
     },
     "checkEmail": {
       "title": "Confira seu e-mail",
-      "body": "Enviamos um link de confirmação para {{email}}. Abra o link neste celular para ativar sua conta.",
-      "resend": "Reenviar e-mail",
-      "resent": "E-mail enviado de novo.",
-      "backToSignIn": "Voltar para o login"
+      "body": "Enviamos um código de confirmação para {{email}}. Digite aqui para ativar sua conta.",
+      "resend": "Enviar outro código",
+      "resent": "Enviamos um novo código.",
+      "backToSignIn": "Voltar para o login",
+      "codeLabel": "Código",
+      "codePlaceholder": "000000",
+      "confirm": "Confirmar",
+      "codeRequired": "Digite o código que chegou no seu e-mail.",
+      "spam": "Não chegou? Confira a caixa de spam ou peça outro código."
     },
     "callback": {
       "loading": "Confirmando sua conta…",
@@ -86,7 +91,10 @@
       "weakPassword": "Escolha uma senha mais forte.",
       "invalidEmail": "Digite um e-mail válido.",
       "rateLimited": "Muitas tentativas. Espere alguns minutos.",
-      "network": "Sem conexão. Confira sua internet e tente de novo."
+      "network": "Sem conexão. Confira sua internet e tente de novo.",
+      "invalidCode": "Código inválido ou expirado. Confira os números ou peça outro código.",
+      "emailRateLimited": "Não conseguimos enviar o e-mail agora porque o limite de envios foi atingido. Tente de novo daqui a pouco.",
+      "server": "Algo deu errado do nosso lado. Tente de novo em alguns minutos."
     },
     "resendConfirmation": "Reenviar e-mail de confirmação",
     "social": {
@@ -94,6 +102,20 @@
       "google": "Continuar com o Google",
       "or": "ou",
       "error": "Não deu para entrar agora. Tente de novo em instantes."
+    },
+    "forgotPassword": {
+      "link": "Esqueci minha senha",
+      "title": "Redefinir senha",
+      "intro": "Digite o e-mail da sua conta. Vamos mandar um código para você criar uma senha nova.",
+      "send": "Enviar código",
+      "sentTitle": "Crie uma senha nova",
+      "sentBody": "Se existir uma conta com {{email}}, o código já está a caminho. Digite o código e a senha nova.",
+      "newPassword": "Senha nova",
+      "save": "Salvar senha e entrar",
+      "resend": "Enviar outro código",
+      "resent": "Enviamos um novo código.",
+      "changeEmail": "Usar outro e-mail",
+      "backToSignIn": "Voltar para o login"
     }
   },
   "onboarding": {

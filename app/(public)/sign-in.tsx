@@ -1,15 +1,16 @@
 import { router } from 'expo-router';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import { Pressable } from 'react-native';
 
 import { AppText, Button, Screen, TextField } from '@/components';
 import { signInWithEmail } from '@/features/auth/api';
 import { getAuthErrorKey, isEmailNotConfirmed } from '@/features/auth/errors';
 import { enabledSocialProviders } from '@/features/auth/providers';
 import { SocialAuthButtons } from '@/features/auth/SocialAuthButtons';
-import { LegalNotice } from '@/features/legal/LegalNotice';
 import { isValidEmail } from '@/features/auth/validation';
-import { useTheme } from '@/theme';
+import { LegalNotice } from '@/features/legal/LegalNotice';
+import { fontFamilies, useTheme } from '@/theme';
 
 export default function SignIn() {
   const { t } = useTranslation();
@@ -64,6 +65,22 @@ export default function SignIn() {
         autoComplete="current-password"
         textContentType="password"
       />
+      <Pressable
+        accessibilityRole="button"
+        hitSlop={8}
+        onPress={() =>
+          router.push({ pathname: '/forgot-password', params: { email: email.trim() } })
+        }
+        style={{ alignSelf: 'flex-end', marginTop: -spacing.sm }}
+      >
+        <AppText
+          variant="bodySmall"
+          color="primary"
+          style={{ fontFamily: fontFamilies.sansSemiBold }}
+        >
+          {t('auth.forgotPassword.link')}
+        </AppText>
+      </Pressable>
 
       {error ? <AppText color="error">{error}</AppText> : null}
       {needsConfirmation ? (

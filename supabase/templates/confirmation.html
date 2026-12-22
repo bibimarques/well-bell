@@ -1,0 +1,53 @@
+<!--
+  Well Bell: e-mail de confirmação do cadastro (Supabase → Authentication → Emails → Confirm signup).
+  Mostra o código de 6 dígitos que a pessoa digita no app; sem link, para não depender de redirecionamento.
+  O idioma vem do cadastro (user_metadata.language): "en" em inglês, o resto em português.
+  Assunto sugerido: Seu código do Well Bell
+-->
+{{ $en := eq (printf "%v" .Data.language) "en" }}
+<!doctype html>
+<html lang="{{ if $en }}en{{ else }}pt-BR{{ end }}">
+  <body style="margin:0;padding:0;background:#FBF4F7;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#FBF4F7;padding:32px 16px;">
+      <tr>
+        <td align="center">
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:480px;background:#FFFFFF;border-radius:28px;overflow:hidden;box-shadow:0 12px 40px rgba(126,91,194,0.12);">
+            <tr>
+              <td style="height:8px;background:#F6B8D3;background-image:linear-gradient(110deg,#F6B8D3 0%,#CDBBF6 100%);"></td>
+            </tr>
+            <tr>
+              <td style="padding:36px 36px 8px 36px;font-family:Georgia,'Times New Roman',serif;font-style:italic;font-size:22px;color:#7E5BC2;">
+                Well Bell
+              </td>
+            </tr>
+            <tr>
+              <td style="padding:8px 36px 0 36px;font-family:Georgia,'Times New Roman',serif;font-size:28px;line-height:34px;color:#2B2140;">
+                {{ if $en }}Your account is almost ready{{ else }}Sua conta está quase pronta{{ end }}
+              </td>
+            </tr>
+            <tr>
+              <td style="padding:16px 36px 0 36px;font-family:Helvetica,Arial,sans-serif;font-size:15px;line-height:23px;color:#6B5F7D;">
+                {{ if $en }}Enter this code in the app to confirm your email:{{ else }}Digite este código no app para confirmar seu e-mail:{{ end }}
+              </td>
+            </tr>
+            <tr>
+              <td align="center" style="padding:24px 36px;">
+                <div style="display:inline-block;padding:18px 28px;border-radius:20px;background:#F7F1FC;border:1px solid #E7DCF7;font-family:Helvetica,Arial,sans-serif;font-size:34px;font-weight:bold;letter-spacing:10px;color:#2B2140;">
+                  {{ .Token }}
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td style="padding:0 36px 32px 36px;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#8C819C;">
+                {{ if $en }}The code expires in 1 hour. If you didn't create a Well Bell account, you can ignore this email.{{ else }}O código vale por 1 hora. Se você não criou uma conta no Well Bell, pode ignorar este e-mail.{{ end }}
+              </td>
+            </tr>
+          </table>
+          <p style="margin:20px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:12px;color:#A99FB8;">
+            {{ if $en }}Well Bell · your goals, with intention{{ else }}Well Bell · seus objetivos, com intenção{{ end }}
+          </p>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

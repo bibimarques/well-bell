@@ -65,10 +65,15 @@
     },
     "checkEmail": {
       "title": "Check your email",
-      "body": "We sent a confirmation link to {{email}}. Open it on this phone to activate your account.",
-      "resend": "Resend email",
-      "resent": "Email sent again.",
-      "backToSignIn": "Back to sign in"
+      "body": "We sent a confirmation code to {{email}}. Enter it here to activate your account.",
+      "resend": "Send another code",
+      "resent": "We sent you a new code.",
+      "backToSignIn": "Back to sign in",
+      "codeLabel": "Code",
+      "codePlaceholder": "000000",
+      "confirm": "Confirm",
+      "codeRequired": "Enter the code from your email.",
+      "spam": "Didn't get it? Check your spam folder or ask for another code."
     },
     "callback": {
       "loading": "Confirming your account…",
@@ -86,7 +91,10 @@
       "weakPassword": "Choose a stronger password.",
       "invalidEmail": "Enter a valid email.",
       "rateLimited": "Too many attempts. Please wait a few minutes.",
-      "network": "No connection. Check your internet and try again."
+      "network": "No connection. Check your internet and try again.",
+      "invalidCode": "Invalid or expired code. Check the numbers or ask for another code.",
+      "emailRateLimited": "We couldn't send the email right now because the sending limit was reached. Please try again in a little while.",
+      "server": "Something went wrong on our side. Please try again in a few minutes."
     },
     "resendConfirmation": "Resend confirmation email",
     "social": {
@@ -94,6 +102,20 @@
       "google": "Continue with Google",
       "or": "or",
       "error": "We couldn't sign you in. Please try again in a moment."
+    },
+    "forgotPassword": {
+      "link": "Forgot my password",
+      "title": "Reset password",
+      "intro": "Enter your account email. We'll send you a code to create a new password.",
+      "send": "Send code",
+      "sentTitle": "Create a new password",
+      "sentBody": "If there's an account for {{email}}, the code is on its way. Enter the code and your new password.",
+      "newPassword": "New password",
+      "save": "Save password and sign in",
+      "resend": "Send another code",
+      "resent": "We sent you a new code.",
+      "changeEmail": "Use another email",
+      "backToSignIn": "Back to sign in"
     }
   },
   "onboarding": {
