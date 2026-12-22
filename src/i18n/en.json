@@ -1,0 +1,715 @@
+{
+  "app": {
+    "name": "Well Bell",
+    "tagline": "Your wishes, gently held."
+  },
+  "common": {
+    "continue": "Continue",
+    "back": "Back",
+    "save": "Save",
+    "cancel": "Cancel",
+    "loading": "Loading…",
+    "errorGeneric": "Something went wrong. Please try again.",
+    "errorLoading": "We couldn't load your data.",
+    "retry": "Try again",
+    "close": "Close"
+  },
+  "tabs": {
+    "home": "Home",
+    "methods": "Methods",
+    "meditate": "Meditate",
+    "journal": "Journal",
+    "profile": "Profile"
+  },
+  "comingSoon": {
+    "label": "Coming soon",
+    "meditate": "Guided meditations made from your goals, with the length and voice you choose."
+  },
+  "welcome": {
+    "slides": {
+      "one": {
+        "title": "Your goals, with intention",
+        "body": "Pick up to three areas of your life and write what you want to manifest."
+      },
+      "two": {
+        "title": "Methods for every day",
+        "body": "369, scripting, gratitude, visualization and more, with step-by-step guided exercises."
+      },
+      "three": {
+        "title": "A commitment to yourself",
+        "body": "Choose 7, 21 or 30 days and follow your practice, one day at a time."
+      }
+    },
+    "createAccount": "Sign up with email",
+    "haveAccount": "I already have an account",
+    "slideLabel": "Slide {{current}} of {{total}}"
+  },
+  "auth": {
+    "fields": {
+      "name": "Your name",
+      "email": "Email",
+      "password": "Password"
+    },
+    "passwordHint": "At least 6 characters",
+    "signIn": {
+      "title": "Welcome back",
+      "subtitle": "Sign in to continue.",
+      "submit": "Sign in",
+      "noAccount": "Don't have an account? Create one"
+    },
+    "signUp": {
+      "title": "Create your account",
+      "subtitle": "It only takes a minute.",
+      "submit": "Create account",
+      "haveAccount": "Already have an account? Sign in"
+    },
+    "checkEmail": {
+      "title": "Check your email",
+      "body": "We sent a confirmation link to {{email}}. Open it on this phone to activate your account.",
+      "resend": "Resend email",
+      "resent": "Email sent again.",
+      "backToSignIn": "Back to sign in"
+    },
+    "callback": {
+      "loading": "Confirming your account…",
+      "error": "This link is invalid or has expired. Try signing in or request a new email."
+    },
+    "validation": {
+      "nameRequired": "Tell us your name.",
+      "invalidEmail": "Enter a valid email.",
+      "passwordTooShort": "Use at least 6 characters."
+    },
+    "errors": {
+      "invalidCredentials": "Incorrect email or password.",
+      "emailNotConfirmed": "Confirm your email before signing in.",
+      "userAlreadyExists": "There's already an account with this email.",
+      "weakPassword": "Choose a stronger password.",
+      "invalidEmail": "Enter a valid email.",
+      "rateLimited": "Too many attempts. Please wait a few minutes.",
+      "network": "No connection. Check your internet and try again."
+    },
+    "resendConfirmation": "Resend confirmation email",
+    "social": {
+      "apple": "Continue with Apple",
+      "google": "Continue with Google",
+      "or": "or",
+      "error": "We couldn't sign you in. Please try again in a moment."
+    }
+  },
+  "onboarding": {
+    "hello": "Hi, {{name}}",
+    "helloNoName": "Hi!",
+    "step": "Step {{current}} of {{total}}"
+  },
+  "areas": {
+    "title": "Which areas of your life do you want to grow in?",
+    "subtitle": "Choose up to {{max}}. You can change this later.",
+    "names": {
+      "love": "Love",
+      "career": "Career",
+      "money": "Abundance",
+      "health": "Health and body",
+      "peace": "Inner peace",
+      "self_love": "Self-love",
+      "creativity": "Creativity",
+      "relationships": "Family and friends"
+    }
+  },
+  "goals": {
+    "title": "Your goals",
+    "subtitle": "Choose up to {{max}}. They shape your affirmations and meditations.",
+    "ownLabel": "Or write it in your own words",
+    "ownPlaceholder": "I…",
+    "tip": "Tip: write in the present tense, as if it were already true, and focus on what you want.",
+    "counter": "{{count}} of {{max}} chosen",
+    "save": "Save goals",
+    "suggestions": {
+      "love": {
+        "one": "I attract a light, respectful and true love.",
+        "two": "I live in relationships where I feel seen and cared for.",
+        "three": "I open myself to love and be loved without fear."
+      },
+      "career": {
+        "one": "I do work that is meaningful to me.",
+        "two": "My ideas are heard and valued.",
+        "three": "I grow in my career with confidence and ease."
+      },
+      "money": {
+        "one": "I earn well doing what I love.",
+        "two": "Money comes to me easily and often.",
+        "three": "I take care of my money with calm and clarity."
+      },
+      "health": {
+        "one": "I care for my body with love every day.",
+        "two": "I sleep well and wake up full of energy.",
+        "three": "My body is strong, healthy and full of life."
+      },
+      "peace": {
+        "one": "I find calm even on busy days.",
+        "two": "I let go of what I can't control.",
+        "three": "My mind is a peaceful place to be."
+      },
+      "self_love": {
+        "one": "I treat myself as kindly as I treat the people I love.",
+        "two": "I am enough just as I am.",
+        "three": "I trust myself and my choices."
+      },
+      "creativity": {
+        "one": "I create every day, without fear of mistakes.",
+        "two": "My ideas flow easily.",
+        "three": "I bring the projects I love to life."
+      },
+      "relationships": {
+        "one": "I am surrounded by people who are good for me.",
+        "two": "My family lives in harmony and care.",
+        "three": "I nurture true and easy friendships."
+      }
+    },
+    "errors": {
+      "empty": "Choose or write at least one goal.",
+      "limit": "You can have up to {{max}} goals."
+    }
+  },
+  "goalsSettings": {
+    "title": "Your goals",
+    "subtitle": "You can have up to {{max}} active goals. When one comes true, mark it and it becomes a win in your Journal.",
+    "delete": "Delete goal",
+    "manifest": "It came true!",
+    "keepOne": "Keep at least one active goal. To replace the last one, add a new one first.",
+    "addTitle": "New goal",
+    "areaLabel": "Life area (optional)",
+    "textLabel": "Your goal",
+    "placeholder": "Write it in the present tense, as if it were real",
+    "add": "Add goal",
+    "full": "You already have {{max}} active goals. Complete or delete one to add another.",
+    "manifestedTitle": "Achieved",
+    "reflection": {
+      "title": "How wonderful! Before you mark it…",
+      "label": "What changed in you along the way? (optional)",
+      "placeholder": "Today I notice that…",
+      "confirm": "Mark as achieved"
+    },
+    "nextCycle": {
+      "title": "Goal achieved!",
+      "body": "It's already in your Journal. Whenever you feel like it, pick a next goal below."
+    }
+  },
+  "goalPlan": {
+    "create": "Plan the path",
+    "edit": "Edit plan",
+    "intro": "Dreaming about your goal helps more when you also think about the path. What, in you, might get in the way? What will you do when it happens? And how does someone who already lives this act?",
+    "obstacleLabel": "What might get in the way (optional)",
+    "obstaclePlaceholder": "E.g.: when I'm tired, I put it off",
+    "planLabel": "When that happens, I will… (optional)",
+    "planPlaceholder": "E.g.: do just 5 minutes, even if tired",
+    "obstacleShort": "Might get in the way:",
+    "planShort": "When it happens:",
+    "save": "Save plan",
+    "cancel": "Cancel",
+    "identityShort": "Who I'm becoming:",
+    "identityLabel": "How does the version of you who already lives this act? (optional)",
+    "identityPlaceholder": "E.g.: protects their own time and says no without guilt"
+  },
+  "habits": {
+    "title": "Habit swap",
+    "subtitle": "Swapping works better than just cutting. Choose what to drop, what to do instead, and mark the days you managed it.",
+    "emptyTitle": "Start with just one",
+    "emptyBody": "Think of a small habit that pulls you away from your goals and what you want to do instead. E.g.: stop grabbing your phone when you wake up and take three deep breaths instead.",
+    "leaveShort": "Drop: {{text}}",
+    "delete": "Delete habit",
+    "week_zero": "No days in the last 7 yet",
+    "week_one": "{{count}} day in the last 7",
+    "week_other": "{{count}} days in the last 7",
+    "markToday": "I made the swap today",
+    "doneToday": "Done today. Tap to undo",
+    "addTitle": "New habit",
+    "leaveLabel": "What you want to drop (optional)",
+    "leavePlaceholder": "E.g.: grabbing my phone when I wake up",
+    "adoptLabel": "What you will do instead",
+    "adoptPlaceholder": "E.g.: take three deep breaths",
+    "goalLabel": "Linked to a goal (optional)",
+    "add": "Add habit",
+    "full": "You already have {{max}} habits. A few at a time works best: delete one to start another.",
+    "tip": "Start small and repeat. If you miss a day, that is okay: what matters is coming back the next day. Marked days also count toward your commitment."
+  },
+  "commitment": {
+    "title": "How many days do you want to commit to your practice?",
+    "subtitle": "A little each day makes a difference. Any method or meditation counts.",
+    "days": "{{count}} days",
+    "descriptions": {
+      "7": "A gentle start",
+      "21": "Three weeks to find your rhythm",
+      "30": "A whole month of practice"
+    },
+    "note": "If you miss a day, your count just pauses. No starting over.",
+    "save": "Start my {{count}} days",
+    "restart": "Restart with {{count}} days",
+    "restartNote": "Saving restarts the count today. The practices you've done stay in your Journal."
+  },
+  "schedule": {
+    "title": "When should we remind you?",
+    "subtitle": "Choose when to get your daily affirmation and practice reminder.",
+    "windows": {
+      "morning": "Morning",
+      "midday": "Midday",
+      "afternoon": "Afternoon",
+      "evening": "Evening"
+    },
+    "windowRange": "{{start}}–{{end}}",
+    "note": "Reminders will be turned on in an upcoming update.",
+    "save": "Finish",
+    "errors": {
+      "noWindow": "Choose at least one time of day."
+    }
+  },
+  "home": {
+    "greeting": {
+      "morning": "Good morning, {{name}}",
+      "afternoon": "Good afternoon, {{name}}",
+      "evening": "Good evening, {{name}}"
+    },
+    "greetingNoName": {
+      "morning": "Good morning",
+      "afternoon": "Good afternoon",
+      "evening": "Good evening"
+    },
+    "subtitle": "You are exactly where you need to be.",
+    "affirmation": {
+      "label": "Today's affirmation",
+      "quote": "“{{text}}”",
+      "seeAll": "See all"
+    },
+    "practice": {
+      "title": "Your practice today",
+      "meditate": "Meditate",
+      "method": "A method",
+      "journal": "Journal"
+    },
+    "commitment": {
+      "progress": "{{done}} of {{total}} days of practice",
+      "today_one": "Today counts. {{count}} day to go.",
+      "today_other": "Today counts. {{count}} days to go.",
+      "pending_one": "Do any practice today to add your last day.",
+      "pending_other": "Do any practice today to add one more day. {{count}} to go.",
+      "complete": "Commitment complete. Well done!"
+    },
+    "goals": "Your goals",
+    "routine": {
+      "edit": "Edit",
+      "progress": "{{done}} of {{total}} done today",
+      "done": "Done",
+      "doneLabel": "{{name}}, done today",
+      "emptyTitle": "Build your routine",
+      "emptyBody": "Choose which practices to do and when. They show up here as a checklist.",
+      "create": "Build my routine"
+    },
+    "habits": {
+      "title": "Your habits"
+    },
+    "orbit": {
+      "lit_one": "{{done}} of {{count}} star lit today",
+      "lit_other": "{{done}} of {{count}} stars lit today",
+      "allLit": "Every star is lit today",
+      "next": "Next star",
+      "emptyBody": "For now, the stars are shortcuts. Build your routine and each practice becomes a star that lights up when you do it."
+    },
+    "streak": {
+      "days_one": "day in a row",
+      "days_other": "days in a row",
+      "keep": "Practice today to keep your streak"
+    }
+  },
+  "methods": {
+    "title": "Methods",
+    "subtitle": "Practices to work on your goals, step by step.",
+    "back": "Methods",
+    "categories": {
+      "all": "All",
+      "writing": "Writing",
+      "visualization": "Visualization",
+      "voice": "Voice"
+    },
+    "minutes_one": "{{count}} min",
+    "minutes_other": "{{count}} min",
+    "aboutTitle": "How it works",
+    "stepsTitle": "Step by step",
+    "tipTitle": "Tip",
+    "items": {
+      "method369": {
+        "name": "369 Method",
+        "short": "Write your intention 3, 6 and 9 times throughout the day.",
+        "about": "You write the same sentence at three moments of the day. The repetition keeps your intention present from morning to night.",
+        "steps": {
+          "1": "Pick a goal and write a short sentence in the present tense, as if it were already real.",
+          "2": "In the morning, write the sentence 3 times.",
+          "3": "In the afternoon, write the same sentence 6 times.",
+          "4": "At night, before bed, write it 9 times."
+        },
+        "tip": "Use the same sentence for several days in a row. Consistency matters more than perfection."
+      },
+      "scripting": {
+        "name": "Scripting",
+        "short": "Write about your ideal day as if it had already happened.",
+        "about": "You describe in writing, in detail, what it is like to live with your goal achieved. Writing with emotion makes the scene more concrete.",
+        "steps": {
+          "1": "Pick a goal and imagine the day it is already real.",
+          "2": "Write in the first person, in the present or past tense: “Today I…”.",
+          "3": "Add details: where you are, who you are with and how you feel.",
+          "4": "End with gratitude and note one small action for today that brings you closer."
+        },
+        "tip": "Don't worry about perfect writing. What matters is how you feel while writing."
+      },
+      "gratitude": {
+        "name": "Gratitude list",
+        "short": "Write down three things you are grateful for today.",
+        "about": "Paying attention to what is already good helps you notice more good things in your day. It is a simple habit that pairs with any other method.",
+        "steps": {
+          "1": "Take a quiet moment, in the morning or before bed.",
+          "2": "Write three things you are grateful for today, even small ones.",
+          "3": "For each one, write why it matters to you.",
+          "4": "Also give thanks for something still to come, as if it had already arrived."
+        },
+        "tip": "Try not to repeat items from one day to the next. It trains you to notice new things."
+      },
+      "visualization": {
+        "name": "Visualization",
+        "short": "Spend a few minutes living the scene of your achieved goal and the first step toward it.",
+        "about": "You imagine your goal achieved and then the path to it: what might get in the way and the first step. Dreaming and planning together works better than dreaming alone.",
+        "steps": {
+          "1": "Sit comfortably, close your eyes and take three deep breaths.",
+          "2": "Picture your goal achieved, with sounds, smells and textures. Above all, feel the relief from what hurts or is missing today.",
+          "3": "Now think about what, in you, might get in the way. See yourself handling it calmly.",
+          "4": "Picture the first step you can take today. Then take a deep breath and slowly open your eyes."
+        },
+        "tip": "Visualize in the morning or before bed, when your mind is calmer."
+      },
+      "visionBoard": {
+        "name": "Vision board",
+        "short": "Build a board with images that represent your goals.",
+        "about": "A board with photos and words that remind you of what you want to live. Looking at it every day keeps your goals in sight.",
+        "steps": {
+          "1": "Pick one to three goals for the board.",
+          "2": "Gather your own photos and images that represent each goal.",
+          "3": "Put everything in one place and add short words or phrases.",
+          "4": "Keep the board where you see it every day and look at it with attention."
+        },
+        "tip": "Build your vision board with your own photos using the button below or the Journal tab."
+      },
+      "mirror": {
+        "name": "Mirror affirmations",
+        "short": "Say your affirmations out loud, looking into your own eyes.",
+        "about": "Speaking out loud while looking at your reflection makes affirmations more personal. It may feel strange at first, and that's okay.",
+        "steps": {
+          "1": "Stand in front of a mirror, ideally right after waking up.",
+          "2": "Look into your eyes and take a deep breath.",
+          "3": "Say each affirmation out loud, slowly, three times.",
+          "4": "Notice how you feel and finish with a thank-you."
+        },
+        "tip": "Speak kindly, the way you would to someone you love. If a sentence feels false, swap it for one that feels possible."
+      },
+      "review": {
+        "name": "Evening review",
+        "short": "Before bed, look back at your day calmly and choose what to do differently tomorrow.",
+        "about": "Much of the day happens on autopilot. Reviewing your day brings awareness to your habits and shows what you want to change, without guilt. It is an ancient exercise: Pythagoras already recommended it to his students.",
+        "steps": {
+          "1": "Set aside three minutes before bed, somewhere quiet.",
+          "2": "Recall what you did on autopilot today: a reaction, a habit, a repeated thought.",
+          "3": "Choose one small thing to do differently tomorrow.",
+          "4": "Finish by noting something good you noticed today."
+        },
+        "tip": "Look at your day kindly, as someone observing, not judging. For flaws, say “I am being” rather than “I am”."
+      }
+    },
+    "startExercise": "Start exercise",
+    "openVisionBoard": "Open my vision board",
+    "habits": {
+      "title": "Habit swap",
+      "subtitle": "Drop one habit and put another in its place, one day at a time."
+    }
+  },
+  "practice": {
+    "label": "Exercise",
+    "finish": "Finish practice",
+    "pickGoal": "Pick a goal",
+    "done": {
+      "title": "Practice complete",
+      "body": "It's great that you took this time for yourself. It's saved in your history.",
+      "back": "Back"
+    },
+    "method369": {
+      "period": {
+        "morning": "Morning: write it {{count}} times",
+        "afternoon": "Afternoon: write it {{count}} times",
+        "evening": "Night: write it {{count}} times"
+      },
+      "intro": "Use a short sentence in the present tense, as if it were already real. Write with attention, one at a time.",
+      "phraseLabel": "Your sentence",
+      "writeLabel": "Write the sentence",
+      "add": "Done writing",
+      "progress": "{{done}} of {{total}}"
+    },
+    "scripting": {
+      "prompt": "Imagine the day your goal is already real. Describe how it went, in the first person and in detail.",
+      "promptGoal": "Imagine the day “{{goal}}” is already real. Describe how it went, in the first person and in detail.",
+      "label": "Your text",
+      "placeholder": "Today I…"
+    },
+    "gratitude": {
+      "itemLabel": "Today I'm grateful for… ({{number}})",
+      "itemPlaceholder": "What happened and why it matters to you",
+      "futureLabel": "And I'm grateful, as if it had already arrived (optional)",
+      "futurePlaceholder": "Thank you for…"
+    },
+    "visualization": {
+      "intro": "Find a quiet spot. There are 4 steps of just over a minute each; the next one starts on its own.",
+      "start": "Start",
+      "next": "Next step",
+      "scene": "Your scene",
+      "end": "Take a deep breath and slowly come back.",
+      "plan": "Your plan",
+      "soundOn": "Sound on",
+      "soundOff": "Sound off",
+      "soundToggleOff": "Turn off the ambient sound",
+      "soundToggleOn": "Turn on the ambient sound"
+    },
+    "mirror": {
+      "intro": "Stand in front of a mirror, look into your eyes and say the affirmation out loud. Tap the button each time.",
+      "counter": "Affirmation {{current}} of {{total}}",
+      "said": "I said it out loud",
+      "end": "You said all your affirmations."
+    },
+    "paper": {
+      "inApp": "Write in the app",
+      "onPaper": "I wrote it on paper",
+      "title": "Done in your notebook",
+      "intro": "Write by hand, following the steps below. When you're done, just mark it here: the practice counts toward your commitment and shows up in your Journal.",
+      "done": "Mark as done"
+    },
+    "action": {
+      "label": "Your small action for today (optional)",
+      "placeholder": "Today I will…"
+    },
+    "review": {
+      "intro": "Three quick questions. Answer whatever makes sense today: one answer is enough to finish.",
+      "questions": {
+        "automatic": {
+          "label": "What did I do on autopilot today?",
+          "placeholder": "E.g.: I snapped when…"
+        },
+        "tomorrow": {
+          "label": "What do I want to do differently tomorrow?",
+          "placeholder": "Tomorrow I will…"
+        },
+        "good": {
+          "label": "Something good I noticed today",
+          "placeholder": "Today I noticed…"
+        }
+      },
+      "short": {
+        "automatic": "On autopilot:",
+        "tomorrow": "Tomorrow:",
+        "good": "Something good:"
+      }
+    }
+  },
+  "routine": {
+    "title": "Your routine",
+    "subtitle": "Choose when you want to do each practice. Leave out the ones you don't want.",
+    "none": "Not included",
+    "periods": {
+      "morning": "Morning",
+      "afternoon": "Afternoon",
+      "evening": "Night"
+    },
+    "note": "Reminders at these times are coming in a future update.",
+    "save_zero": "Save empty routine",
+    "save_one": "Save routine with {{count}} practice",
+    "save_other": "Save routine with {{count}} practices"
+  },
+  "affirmations": {
+    "title": "Affirmations",
+    "subtitle": "Present-tense sentences to repeat and feel. You don't need to believe them right away: start with the ones that feel possible. They show up in your daily affirmation and in the mirror exercise.",
+    "mine": "Your affirmations",
+    "empty": "You don't have any affirmations yet. Write your own or tap the heart on a suggestion.",
+    "writeLabel": "Write an affirmation",
+    "writePlaceholder": "I am…",
+    "add": "Add",
+    "remove": "Remove affirmation",
+    "limit": "You've reached the limit of 50 affirmations.",
+    "suggestions": "Suggestions for you",
+    "saveLabel": "Save: {{text}}",
+    "savedLabel": "Saved: {{text}}. Tap to remove.",
+    "library": {
+      "love": {
+        "1": "I deserve a love that is light, mutual and true.",
+        "2": "I'm learning to recognize the love I deserve.",
+        "3": "My heart is open to give and receive love.",
+        "4": "I attract relationships that are good for me."
+      },
+      "career": {
+        "1": "My work has purpose and is recognized.",
+        "2": "New opportunities open up for me every day.",
+        "3": "I trust my ability to grow.",
+        "4": "I do what I love, and it supports me."
+      },
+      "money": {
+        "1": "I'm open to new ways of earning money.",
+        "2": "I have a calm and healthy relationship with money.",
+        "3": "I deserve prosperity and abundance.",
+        "4": "Every day I take better care of my finances."
+      },
+      "health": {
+        "1": "I thank my body for everything it does for me.",
+        "2": "I choose habits that are good for me.",
+        "3": "With every breath, I feel more energy.",
+        "4": "I respect my body's pace and limits."
+      },
+      "peace": {
+        "1": "I choose calm, even on busy days.",
+        "2": "I let go of what I can't control.",
+        "3": "My mind is at peace and my heart is calm.",
+        "4": "I allow myself to rest without guilt."
+      },
+      "self_love": {
+        "1": "I'm learning to accept myself as I am.",
+        "2": "I treat myself with kindness and patience.",
+        "3": "I celebrate every step I take.",
+        "4": "I deserve all the good that comes to me."
+      },
+      "creativity": {
+        "1": "When I begin, ideas come.",
+        "2": "I trust my creative voice.",
+        "3": "I allow myself to create without fear of mistakes.",
+        "4": "My creativity renews itself every day."
+      },
+      "relationships": {
+        "1": "I move closer to people who are good for me.",
+        "2": "I nurture sincere and easy relationships.",
+        "3": "I communicate with clarity and kindness.",
+        "4": "I attract friendships that inspire me."
+      }
+    }
+  },
+  "journal": {
+    "title": "Journal",
+    "subtitle": "Your notes, wins and practices, all in one place.",
+    "newNote": "New note",
+    "newWin": "New win",
+    "filters": {
+      "all": "All",
+      "note": "Notes",
+      "win": "Wins",
+      "practice": "Practices"
+    },
+    "kinds": {
+      "note": "Note",
+      "win": "Win"
+    },
+    "manifested": "Goal achieved",
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "delete": "Delete note",
+    "empty": "Your journal is still empty. Write a note, record a win or do an exercise in the Methods tab.",
+    "summary": {
+      "method369_one": "“{{text}}”, written {{count}} time",
+      "method369_other": "“{{text}}”, written {{count}} times",
+      "mirror_one": "{{count}} affirmation said out loud",
+      "mirror_other": "{{count}} affirmations said out loud",
+      "visualization": "Guided visualization completed.",
+      "onPaper": "Done by hand, in a notebook.",
+      "action": "Small action: {{text}}"
+    },
+    "save": "Save to journal",
+    "entry": {
+      "label": "Your text",
+      "note": {
+        "title": "New note",
+        "prompt": "Write anything: how your day went, how you feel, what you want to attract.",
+        "placeholder": "Today…"
+      },
+      "win": {
+        "title": "New win",
+        "prompt": "Record something good that happened, big or small. Recognizing your wins helps attract more.",
+        "placeholder": "Today I managed to…"
+      }
+    },
+    "reflection": "What changed: {{text}}"
+  },
+  "visionBoard": {
+    "title": "Vision board",
+    "subtitle": "A board with your photos and words that remind you of what you want to live. Your photos are kept private to you.",
+    "summary_zero": "Build yours with your photos",
+    "summary_one": "{{count}} photo",
+    "summary_other": "{{count}} photos",
+    "add": "Add photo",
+    "edit": "Edit",
+    "done": "Done",
+    "remove": "Remove photo",
+    "photo": "Vision board photo",
+    "captionLabel": "Caption (optional)",
+    "captionPlaceholder": "E.g. my house by the beach",
+    "save": "Add to board",
+    "count": "{{count}} of {{max}} photos",
+    "full": "Your board is full, with {{max}} photos. Remove one to add another.",
+    "empty": "Pick your own photos and images that represent your goals."
+  },
+  "profile": {
+    "title": "Profile",
+    "email": "Email",
+    "name": "Name",
+    "language": "Language",
+    "languageNames": {
+      "pt-BR": "Português (Brasil)",
+      "en": "English"
+    },
+    "signOut": "Sign out",
+    "routine": {
+      "title": "My routine",
+      "summary_one": "{{count}} practice a day",
+      "summary_other": "{{count}} practices a day",
+      "empty": "Not set up yet"
+    },
+    "affirmations": {
+      "title": "My affirmations",
+      "summary_zero": "Pick or write your own",
+      "summary_one": "{{count}} affirmation",
+      "summary_other": "{{count}} affirmations"
+    },
+    "noName": "No name",
+    "editName": "Edit",
+    "practiceSection": "Your practice",
+    "goals": {
+      "title": "Goals",
+      "summary_one": "{{count}} active",
+      "summary_other": "{{count}} active"
+    },
+    "commitment": {
+      "title": "Commitment",
+      "summary": "{{count}} days, since {{date}}"
+    },
+    "schedule": {
+      "title": "Times"
+    },
+    "habits": {
+      "title": "Habit swap",
+      "summary_zero": "Pick a habit to swap",
+      "summary_one": "{{count}} habit",
+      "summary_other": "{{count}} habits"
+    },
+    "stats": {
+      "commitmentOf": "of {{total}} commitment days",
+      "noCommitment": "no active commitment"
+    }
+  },
+  "theme": {
+    "toLight": "Switch to day mode",
+    "toDark": "Switch to night mode"
+  },
+  "undo": {
+    "action": "Undo",
+    "habit": "Habit deleted",
+    "entry": "Note deleted",
+    "affirmation": "Affirmation deleted",
+    "photo": "Photo deleted"
+  }
+}
